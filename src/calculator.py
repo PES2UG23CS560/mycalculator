@@ -44,7 +44,6 @@ def divide(a, b):
     return result
 
 
-# Optional functions students can add later
 def power(a, b):
     """Return a raised to the power of b."""
     if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
