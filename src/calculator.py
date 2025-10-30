@@ -1,22 +1,15 @@
 """
 Calculator Module - Basic arithmetic operations
-Students can extend this with more functions like power, sqrt, etc.
+Now includes advanced functions: power and square_root
 """
 
-import math
-
-
 def add(a, b):
-    """Add two numbers together."""
-    if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
-        raise TypeError("Both arguments must be numbers")
+    """Add two numbers"""
     return a + b
 
 
 def subtract(a, b):
-    """Subtract b from a."""
-    if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
-        raise TypeError("Both arguments must be numbers")
+    """Subtract b from a"""
     return a - b
 
 
@@ -25,7 +18,7 @@ def multiply(a, b):
     if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
         raise TypeError("Both arguments must be numbers")
 
-    print(f"Multiplying {a} × {b}")
+    print(f"Multiplying {a} × {b}")  # Added logging
     result = a * b
     print(f"Result: {result}")
     return result
@@ -38,33 +31,29 @@ def divide(a, b):
     if b == 0:
         raise ValueError(f"Cannot divide {a} by zero - division by zero is undefined")
 
-    print(f"Dividing {a} ÷ {b}")
+    print(f"Dividing {a} ÷ {b}")  # Added logging
     result = a / b
     print(f"Result: {result}")
     return result
 
 
 def power(a, b):
-    """Return a raised to the power of b."""
-    if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
-        raise TypeError("Both arguments must be numbers")
+    """Raise a to the power of b"""
     return a ** b
 
 
-def sqrt(a):
-    """Return the square root of a number."""
-    if not isinstance(a, (int, float)):
-        raise TypeError("Argument must be a number")
+def square_root(a):
+    """Calculate square root of a"""
     if a < 0:
-        raise ValueError("Cannot take square root of a negative number")
-    return math.sqrt(a)
+        raise ValueError("Cannot calculate square root of negative number")
+    return a ** 0.5
 
 
 if __name__ == "__main__":
-    print("🧮 Calculator Module Demo")
+    print("🧮 Calculator Module")
     print(f"2 + 3 = {add(2, 3)}")
     print(f"5 - 2 = {subtract(5, 2)}")
     print(f"4 × 3 = {multiply(4, 3)}")
     print(f"10 ÷ 2 = {divide(10, 2)}")
     print(f"2 ^ 3 = {power(2, 3)}")
-    print(f"√16 = {sqrt(16)}")
+    print(f"√16 = {square_root(16)}")
