@@ -24,7 +24,7 @@ def multiply(a, b):
     """Multiply two numbers with input validation and logging."""
     if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
         raise TypeError("Both arguments must be numbers")
-    
+
     print(f"Multiplying {a} × {b}")
     result = a * b
     print(f"Result: {result}")
@@ -37,7 +37,7 @@ def divide(a, b):
         raise TypeError("Division requires numeric inputs")
     if b == 0:
         raise ValueError(f"Cannot divide {a} by zero - division by zero is undefined")
-    
+
     print(f"Dividing {a} ÷ {b}")
     result = a / b
     print(f"Result: {result}")
@@ -61,7 +61,7 @@ def sqrt(a):
 
 
 if __name__ == "__main__":
-    print("🧮 Calculator Module")
+    print("🧮 Calculator Module Demo")
     print(f"2 + 3 = {add(2, 3)}")
     print(f"5 - 2 = {subtract(5, 2)}")
     print(f"4 × 3 = {multiply(4, 3)}")

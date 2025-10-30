@@ -2,7 +2,6 @@
 Unit Tests for Calculator
 Students start with 2 passing tests, then add more
 """
-
 import pytest
 from src.calculator import add, subtract, multiply, divide
 
@@ -71,6 +70,11 @@ class TestMultiplyDivide:
         """Test dividing positive numbers"""
         assert divide(10, 2) == 5
         assert divide(15, 3) == 5
+
+    def test_divide_by_zero_raises_error(self):
+        """Test that dividing by zero raises ValueError"""
+        with pytest.raises(ValueError, match="Cannot divide"):
+            divide(10, 0)
 
     def test_divide_negative_numbers(self):
         """Test dividing negative numbers"""
